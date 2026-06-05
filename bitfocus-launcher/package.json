@@ -1,0 +1,29 @@
+{
+  "name": "companion-launcher",
+  "version": "1.0.0",
+  "description": "Bitfocus Companion portable launcher",
+  "type": "module",
+  "main": "launcher.js",
+  "bin": {
+    "companion-launcher": "launcher.js"
+  },
+  "scripts": {
+    "build": "pkg . --output dist/companion-launcher.exe --target node22-win-x64",
+    "build:linux": "pkg . --output dist/companion-launcher --target node22-linux-x64",
+    "build:mac": "pkg . --output dist/companion-launcher-mac --target node22-macos-x64"
+  },
+  "pkg": {
+    "outputPath": "dist",
+    "targets": [
+      "node22-win-x64"
+    ],
+    "assets": []
+  },
+  "devDependencies": {
+    "@yao-pkg/pkg": "^6.2.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT"
+}

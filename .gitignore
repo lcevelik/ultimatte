@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 .monitor_state
 .DS_Store
+
+# Large binaries
+*.zip
+companion-4.3.4/
